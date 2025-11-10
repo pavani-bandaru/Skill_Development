@@ -1,0 +1,54 @@
+Agenda:
+1. integrate database to manipulate
+2. work on Git
+Features of GIT and how to use it in project
+3. using latec how to make presentation
+ 
+\textit -> italic font
+\textbf -> boldness
+\tiny -> for samller text
+\large -> for medium size text
+\Largecapitalize -> for bigger 
+\Largeuppercase -> for ultra large
+\column tag -> to get columns (vertical)
+american mathematical standard ->ams
+crud -> create read update delete
+cicd
+"C:\Users\pavan\OneDrive\Wise"
+
+
+pavan@LIKKU MINGW64 ~
+$ cd OneDrive/Desktop/Wise
+
+pavan@LIKKU MINGW64 ~/OneDrive/Wise
+$ dir
+new\ python-LIKKU.py  users.db
+
+pavan@LIKKU MINGW64 ~/OneDrive/Wise
+$ ls
+'new python-LIKKU.py'   users.db
+
+
+
+
+
+ssh-keygen -o -t rsa -c "name/email" -> command for generating ssh key
+enter
+enter
+enter
+
+//then folder will be generated with .ssh
+
+
+readme.mb
+committ 5-6
+
+
+3 parts
+1 -> actual presentation using latex -> own script,precise,latex design our wish,no thank you note,biblography that we used youtube we used whatever we used we can write then 
+Q/A ->audience,panel role in our project,backend ,latex design ,git part,front end
+3 -> code 
+2 -> git ->good commit parts look in to -> readme.mb file,in commit give good message name entry,images etc 4-5 commits per project
+chatgpt give me the readme.mb file our project
+
+

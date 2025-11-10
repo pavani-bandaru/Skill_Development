@@ -1,0 +1,229 @@
+pavan@LIKKU MINGW64 ~
+$ cd OneDrive/Desktop/gitpractice
+git pavan
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/pavan/OneDrive/Desktop/gitpractice/.git/
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git add file1.txt
+fatal: pathspec 'file1.txt' did not match any files
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/pavan/OneDrive/Desktop/gitpractice/.git/
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ echo "My first git repository"> file1.txt
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        file1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/pavan/OneDrive/Desktop/gitpractice/.git/
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        file1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git commit -m"added some file"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'pavan@LIKKU.(none)')
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        file1.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ ssh-keygen -o -t rsa -C "pavani"
+Generating public/private rsa key pair.
+Enter file in which to save the key (/c/Users/pavan/.ssh/id_rsa):
+Created directory '/c/Users/pavan/.ssh'.
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+Your identification has been saved in /c/Users/pavan/.ssh/id_rsa
+Your public key has been saved in /c/Users/pavan/.ssh/id_rsa.pub
+The key fingerprint is:
+SHA256:f+gm/tlFZ/R66P4NYNkFGPhkRhM/Dkrw/O6DH0xPUwI pavani
+The key's randomart image is:
++---[RSA 3072]----+
+|        .  oE+.  |
+|         +. =+ . |
+|          +=. + +|
+|         . o.= *.|
+|        S . * * +|
+|         . * = * |
+|          o.= * .|
+|        ..o=.+ o.|
+|       ..++.+oo.o|
++----[SHA256]-----+
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git remote add origin git@gitlab.com:developers873508/gitpractice.git
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --all
+The authenticity of host 'gitlab.com (2606:4700:90:0:f22e:fbec:5bed:a9b9)' can't be established.
+ED25519 key fingerprint is SHA256:eUXGGm1YGsMAS7vkcx6JOJdOGHPem5gQp4taiCfCLB8.
+This key is not known by any other names.
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'gitlab.com' (ED25519) to the list of known hosts.
+yeNo refs in common and none specified; doing nothing.
+Perhaps you should specify a branch.
+fatal: the remote end hung up unexpectedly
+remote:
+remote: ========================================================================
+remote:
+remote: ERROR: user canceled the push
+
+remote:
+remote: ========================================================================
+remote:
+error: failed to push some refs to 'gitlab.com:developers873508/gitpractice.git'
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ ^[[200~git config --global user.name "pavani-bandaru"~
+bash: $'\E[200~git': command not found
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git config --global user.name "pavani-bandaru"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git config --global user.email "pavanibandaru1509@gmail.com"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --all
+No refs in common and none specified; doing nothing.
+Perhaps you should specify a branch.
+fatal: the remote end hung up unexpectedly
+remote:
+remote: ========================================================================
+remote:
+remote: ERROR: user canceled the push
+
+remote:
+remote: ========================================================================
+remote:
+error: failed to push some refs to 'gitlab.com:developers873508/gitpractice.git'
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git init
+Reinitialized existing Git repository in C:/Users/pavan/OneDrive/Desktop/gitpractice/.git/
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Turn this message off by running
+hint: "git config advice.addEmptyPathspec false"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git add .
+warning: in the working copy of 'file1.txt', LF will be replaced by CRLF the next time Git touches it
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git commit -m "My first git"
+[master (root-commit) ad8e935] My first git
+ 1 file changed, 1 insertion(+)
+ create mode 100644 file1.txt
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git config --global user.name "pavani-bandaru"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git config --global user.email "pavanibandaru1509@gmail.com"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git remote add origin git@gitlab.com:developers873508/gitpractice.git
+error: remote origin already exists.
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --all
+Enumerating objects: 3, done.
+Counting objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 244 bytes | 244.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+To gitlab.com:developers873508/gitpractice.git
+ * [new branch]      master -> master
+branch 'master' set up to track 'origin/master'.
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --tags
+Everything up-to-date
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git remote rename origin old-origin
+Renaming remote references: 100% (1/1), done.
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git remote rename origin old-origin
+error: No such remote: 'origin'
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git remote add origin git@gitlab.com:developers873508/gitpractice.git
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --all
+Everything up-to-date
+branch 'master' set up to track 'origin/master'.
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --tags
+Everything up-to-date
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git config --global user.name "pavani-bandaru"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git config --global user.email "pavanibandaru1509@gmail.com"
+
+pavan@LIKKU MINGW64 ~/OneDrive/Desktop/gitpractice (master)
+$ git push --set-upstream origin --all
+Everything up-to-date
+branch 'master' set up to track 'origin/master'.
